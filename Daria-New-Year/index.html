@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d1c">
+<title>DARIA.EXE — новогодний спецвыпуск</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="noise"></div><div class="snow" id="snow"></div>
+<header class="nav"><a class="logo" href="#top"><span>✳</span> DARIA<span class="dim">.EXE</span></a><div class="nav-right"><span class="online"><i></i> HOLIDAY MODE: ON</span><button class="sound-toggle" id="soundToggle" title="Звук включён/выключен">♫ <span>ЗВУК: ВЫКЛ</span></button></div></header>
+<main id="top">
+<section class="hero">
+ <div class="hero-copy">
+  <div class="eyebrow"><span class="line"></span> СЕКРЕТНЫЙ ФАЙЛ № 2027-DA</div>
+  <div class="glitch-wrap"><h1 data-text="ДАРЬЯ">ДАРЬЯ</h1></div>
+  <h2>ТВОЙ НОВОГОДНИЙ<br><em>АПГРЕЙД</em><span class="star">✦</span></h2>
+  <p>Похоже, кто-то заслужил персональный праздничный релиз.<br>Разработчик постарался. Не спрашивай, сколько было багов.</p>
+  <button class="main-btn" id="startBtn">ЗАПУСТИТЬ СЮРПРИЗ <b>↗</b></button>
+  <div class="hero-meta"><span>BUILD 2027.01</span><span>100% FRIENDSHIP · 0% DRAMA</span></div>
+ </div>
+ <div class="hero-art" aria-label="Новогодняя иллюстрация">
+  <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="planet">2027</div>
+  <div class="tree">🎄</div><div class="float f1">✦</div><div class="float f2">❄</div><div class="float f3">✧</div>
+  <div class="art-caption"><span>NEW YEAR</span><b>LOADING...</b><i></i></div>
+ </div>
+ <div class="scroll-hint">ЛИСТАЙ ВНИЗ <span>↓</span></div>
+</section>
+
+<section class="boot hidden" id="boot">
+ <div class="terminal-head"><span>● ● ●</span><b>DA R I A _ H O L I D A Y . S Y S</b><span>SECURE</span></div>
+ <div class="terminal" id="terminal"><p>&gt; initializing holiday protocol...</p></div>
+ <div class="progress"><span id="progressBar"></span></div><p class="boot-status" id="bootStatus">ПОДГОТОВКА ПРАЗДНИЧНОГО НАСТРОЕНИЯ</p>
+</section>
+
+<section class="dashboard" id="dashboard">
+ <div class="section-top"><span class="tag">01 / ТВОЯ ПАНЕЛЬ УПРАВЛЕНИЯ</span><span class="tiny">ДОСТУП: ДАРЬЯ ✓</span></div>
+ <h2>Ну что, <em>погнали?</em></h2><p class="sub">Здесь собраны функции, которые официально не нужны, но очень даже пригодятся.</p>
+ <div class="feature-grid">
+  <button class="feature feature-gift" data-open="giftModal"><span class="feature-no">01</span><span class="feature-icon">🎁</span><b>Открыть подарок</b><small>Внутри кое-что есть</small><span class="feature-arrow">↗</span></button>
+  <button class="feature" data-open="fortuneModal"><span class="feature-no">02</span><span class="feature-icon">🔮</span><b>Предсказатель</b><small>Точность: сомнительная</small><span class="feature-arrow">↗</span></button>
+  <button class="feature" data-open="quizModal"><span class="feature-no">03</span><span class="feature-icon">🧠</span><b>Тест на удачу</b><small>Экзамен без подготовки</small><span class="feature-arrow">↗</span></button>
+  <button class="feature" data-open="arcadeModal"><span class="feature-no">04</span><span class="feature-icon">🕹️</span><b>Мини-игра</b><small>Поймай праздничный вайб</small><span class="feature-arrow">↗</span></button>
+ </div>
+</section>
+
+<section class="stats">
+ <div class="stat"><strong data-count="365">0</strong><span>шансов на классный день</span></div>
+ <div class="stat"><strong>∞</strong><span>поводов улыбнуться</span></div>
+ <div class="stat"><strong>0</strong><span>обязательных домашних заданий сегодня*</span></div>
+ <p>* кроме тех, которые уже успела получить 😅</p>
+</section>
+
+<section class="final">
+ <div class="tag">02 / СООБЩЕНИЕ ОТ РАЗРАБОТЧИКА</div><div class="final-card">
+  <div class="sticker">CERTIFIED<br>BEST BRO<br>APPROVED ✓</div>
+  <span class="tiny">ДАРЬЯ, ЭТО ТЕБЕ</span><h2>Пусть новый год<br>будет <em>легендарным.</em></h2>
+  <p>Желаю тебе побольше радостных событий, классных людей рядом, удачи во всех начинаниях и моментов, которые потом будешь вспоминать с улыбкой. Пусть всё плохое остаётся в прошлом году, а хорошее только начинается.</p>
+  <p>И помни: если жизнь выдаёт ошибку — перезагрузи день, выпей чего-нибудь вкусного и попробуй ещё раз. 😎</p>
+  <div class="sign">От твоего лучшего бро) <span>🤝</span></div>
+ </div>
+</section>
+</main>
+
+<section class="availability" id="availability">
+ <div class="tag">03 / ПОСЛЕДНИЙ ВОПРОС</div>
+ <div class="availability-card">
+  <div class="poll-badge">SECRET CHECKPOINT 🔐</div>
+  <div class="poll-icon">🕛</div>
+  <p class="poll-overline">ДАРЬЯ, НУЖНО УТОЧНИТЬ ОДНУ ВЕЩЬ</p>
+  <h2>Ты свободна<br><em>1 января 2027 года</em><br>в 00:30?</h2>
+  <p class="poll-sub">Это не контрольная. Правильного ответа нет… почти 😏</p>
+  <div class="poll-actions" id="pollActions">
+   <button class="poll-yes" id="pollYes">ДА, СВОБОДНА ✨</button>
+   <button class="poll-no" id="pollNo">НЕТ 🙃</button>
+  </div>
+  <p class="poll-hint" id="pollHint">Выбирай честно. Система уважает любой ответ.</p>
+  <div class="poll-result hidden" id="pollResult" aria-live="polite">
+   <div class="result-confetti">🎉 ✨ 🎊</div>
+   <h3>ОТВЕТ ПРИНЯТ!</h3>
+   <p>Отлично! Тогда у меня есть повод подготовить для тебя ещё один маленький сюрприз. Подробности — при встрече 😎</p>
+   <span class="result-sign">— От твоего лучшего бро) 🤝</span>
+  </div>
+  <div class="poll-no-result hidden" id="pollNoResult" aria-live="polite">
+   <b>Ответ «нет» тоже принят 😄</b>
+   <p>Не переживай, кнопка просто решила немного пошутить. Можешь нажать ещё раз — твой ответ важен.</p>
+  </div>
+ </div>
+</section>
+
+<footer><span>DARIA.EXE · NEW YEAR BUILD 2027</span><span>СОЗДАНО С КОДОМ, СНЕГОМ И ПРИКОЛАМИ ❄</span></footer>
+
+<div class="modal hidden" id="giftModal"><div class="modal-card"><button class="close" aria-label="Закрыть">×</button><div class="modal-tag">BONUS CONTENT / 01</div><div class="big-emoji">🎁</div><h2>Подарок обнаружен!</h2><p>Внутри коробки лежит целый год новых возможностей. Чек и гарантийный талон потерялись, но настроение должно работать без перебоев.</p><div class="gift-reveal">🎉 С НОВЫМ ГОДОМ, ДАРЬЯ! 🎉</div><button class="action-btn close-action">ЗАБРАТЬ ПОЗДРАВЛЕНИЕ</button></div></div>
+
+<div class="modal hidden" id="fortuneModal"><div class="modal-card"><button class="close">×</button><div class="modal-tag">RANDOM FUTURE GENERATOR</div><div class="big-emoji">🔮</div><h2>Предсказатель 2027</h2><p id="fortuneText">Нажми кнопку — посмотрим, что там приготовил космос.</p><button class="action-btn" id="fortuneBtn">УЗНАТЬ СУДЬБУ</button></div></div>
+
+<div class="modal hidden" id="quizModal"><div class="modal-card"><button class="close">×</button><div class="modal-tag">LUCK CHECK / 03</div><div class="big-emoji">🧠</div><h2>Тест на удачу</h2><p id="quizQuestion">Выбери число от 1 до 3. Не пытайся угадать — это бесполезно.</p><div class="answers" id="answers"><button data-answer="1">1</button><button data-answer="2">2</button><button data-answer="3">3</button></div><p class="quiz-result" id="quizResult"></p></div></div>
+
+<div class="modal hidden" id="arcadeModal"><div class="modal-card arcade-card"><button class="close">×</button><div class="modal-tag">SNOW CATCHER / 04</div><h2>Поймай снежинки!</h2><p>Нажимай на снежинки, пока не закончились 15 секунд. Посмотрим на твою реакцию 😁</p><div class="game-info"><span>СЧЁТ: <b id="score">0</b></span><span>ВРЕМЯ: <b id="time">15</b></span></div><div class="game-field" id="gameField"><span class="game-start">Жми «Старт» 👇</span></div><button class="action-btn" id="gameStart">СТАРТ ИГРЫ</button><p class="quiz-result" id="gameResult"></p></div></div>
+<div class="toast hidden" id="toast">Сюрприз активирован ✨</div>
+<script src="script.js"></script>
+</body></html>
